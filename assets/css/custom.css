@@ -1,0 +1,449 @@
+/* ===========================
+   Portfolio Custom Styling
+=========================== */
+
+/* Smooth Scroll */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+
+/* Navigation */
+
+#nav{
+
+box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+}
+
+
+/* Logo */
+
+#header .logo{
+
+font-weight:700;
+
+letter-spacing:2px;
+
+}
+
+
+/* Featured Project */
+
+.post.featured{
+
+border-radius:18px;
+
+box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+padding:2rem;
+
+}
+
+
+/* Project Cards */
+
+.posts article{
+
+border-radius:18px;
+
+transition:.35s;
+
+box-shadow:0 8px 22px rgba(0,0,0,.05);
+
+}
+
+
+.posts article:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+
+/* Images */
+
+.image img{
+
+border-radius:12px;
+
+}
+
+
+/* Buttons */
+
+.button{
+
+border-radius:50px;
+
+transition:.3s;
+
+}
+
+
+.button:hover{
+
+transform:translateY(-3px);
+
+}
+
+
+/* Footer */
+
+#footer{
+
+padding-top:2rem;
+
+}
+
+
+/* Contact */
+
+.split.contact section{
+
+padding:1.5rem;
+
+}
+/* ==========================
+   Skills Section
+========================== */
+
+.skill-grid{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+margin-top:25px;
+
+}
+
+.skill{
+
+background:#1e293b;
+
+color:white;
+
+padding:12px 20px;
+
+border-radius:30px;
+
+font-weight:600;
+
+font-size:.95rem;
+
+transition:.3s;
+
+}
+
+.skill:hover{
+
+background:#2563eb;
+
+transform:translateY(-3px);
+
+cursor:pointer;
+
+}
+/* ==========================
+   Better Buttons
+========================== */
+
+.button{
+
+border-radius:40px !important;
+
+font-weight:700;
+
+letter-spacing:.5px;
+
+transition:.3s;
+
+}
+
+.button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+}
+/* ==========================
+   Hero Arrow Animation
+========================== */
+
+#intro .actions:last-child{
+
+margin-top:40px;
+
+}
+
+#intro .actions:last-child .button{
+
+animation:bounce 2s infinite;
+
+border-radius:50%;
+
+width:70px;
+
+height:70px;
+
+line-height:70px;
+
+padding:0;
+
+font-size:22px;
+
+}
+
+@keyframes bounce{
+
+0%,20%,50%,80%,100%{
+
+transform:translateY(0);
+
+}
+
+40%{
+
+transform:translateY(-10px);
+
+}
+
+60%{
+
+transform:translateY(-5px);
+
+}
+
+}
+/* ===========================
+   PROJECT CATEGORIES
+=========================== */
+
+.project-categories{
+
+padding:80px 0;
+
+text-align:center;
+
+}
+
+.category-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:30px;
+
+margin-top:50px;
+
+}
+
+.category-card{
+
+background:#1d1d1d;
+
+padding:40px;
+
+border-radius:15px;
+
+transition:.3s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.category-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.category-card i{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+color:#18A0FB;
+
+}
+
+.category-card h3{
+
+margin-bottom:15px;
+
+color:white;
+
+}
+
+.category-card p{
+
+margin-bottom:25px;
+
+}
+
+@media screen and (max-width:980px){
+
+.category-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* ===========================
+   Technology Icons
+=========================== */
+
+.fa-file-excel{
+
+color:#217346;
+
+font-size:60px;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.fa-chart-column{
+
+color:#F2C811;
+
+font-size:60px;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.fa-database{
+
+color:#5F6B7A;
+
+font-size:60px;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.fa-python{
+
+color:#3776AB;
+
+font-size:60px;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+/* ===========================
+   CUSTOM FOOTER
+=========================== */
+
+.custom-footer{
+    text-align:center;
+    padding:2rem 1rem;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+.footer-content{
+    max-width:800px;
+    margin:0 auto;
+}
+
+.footer-content h2{
+    font-size:1.8rem;
+    margin-bottom:1rem;
+    letter-spacing:1px;
+}
+
+.footer-content > p{
+    max-width:500px;
+    margin:0 auto 2rem;
+    line-height:1.8;
+}
+
+.footer-contact{
+    margin-bottom:2.8rem;
+}
+
+.footer-contact p{
+    margin:.9rem 0;
+    line-height:1.7;
+}
+
+.footer-contact strong{
+    color:#ffffff;
+}
+
+.footer-contact a{
+    border-bottom:none;
+    text-decoration:none;
+}
+
+.footer-contact i{
+    width:28px;
+    margin-right:8px;
+}
+
+.custom-footer .icons{
+    margin-top:1rem;
+    padding:0;
+}
+
+.custom-footer .icons li{
+    display:inline-block;
+    margin:0 .7rem;
+}
+
+.custom-footer .icons a{
+    font-size:1.5rem;
+    transition:.3s ease;
+}
+
+.custom-footer .icons a:hover{
+    transform:translateY(-4px);
+}
+
+#copyright{
+    text-align:center;
+    padding:1.5rem 0;
+    font-size:.9rem;
+    color:#999;
+}
+.custom-footer{
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+#footer.custom-footer{
+    background: transparent !important;
+}
+.posts article{
+    display: flex;
+    flex-direction: column;
+}
+
+.posts article p{
+    flex-grow: 1;
+}
+
+.posts article .actions{
+    margin-top: auto;
+}
