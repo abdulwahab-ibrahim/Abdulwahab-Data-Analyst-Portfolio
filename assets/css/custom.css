@@ -551,3 +551,20 @@ h2 span{
     text-align: center !important;
     width: 100%;
 }
+/* Center all project titles */
+.posts article header {
+    width: 100%;
+    display: block;
+    text-align: center !important;
+}
+
+.posts article header h2 {
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+    text-align: center !important;
+}
+
+.posts article header h2 span {
+    display: block;
+}
