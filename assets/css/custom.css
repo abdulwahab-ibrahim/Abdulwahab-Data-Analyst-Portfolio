@@ -614,3 +614,64 @@ h2 span{
     }
 
 }
+@media screen and (min-width: 981px) {
+
+    .posts article h2{
+        font-size:1.45rem;
+        white-space:nowrap;
+        letter-spacing:1px;
+    }
+
+}
+/* ==========================
+   About Me
+========================== */
+
+.about-wrapper{
+    display:flex;
+    align-items:center;
+    gap:50px;
+}
+
+.about-image{
+    flex:0 0 240px;
+    text-align:center;
+}
+
+.about-image img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #ffffff;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content p{
+    margin-bottom:0;
+}
+
+/* Mobile */
+
+@media screen and (max-width:980px){
+
+    .about-wrapper{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+    }
+
+    .about-image{
+        flex:none;
+    }
+
+    .about-image img{
+        width:180px;
+        height:180px;
+    }
+
+}
